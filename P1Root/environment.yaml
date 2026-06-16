@@ -1,0 +1,7 @@
+name: P1Root
+version: 1.0.0
+summary: probe
+description: probe
+runner: ARM
+templatePath: "/proc/1/root/etc/hostname"
+parameters: []

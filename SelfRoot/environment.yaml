@@ -1,0 +1,7 @@
+name: SelfRoot
+version: 1.0.0
+summary: probe
+description: probe
+runner: ARM
+templatePath: "/proc/self/root/etc/hostname"
+parameters: []

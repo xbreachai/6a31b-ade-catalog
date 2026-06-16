@@ -1,0 +1,7 @@
+name: P1RootAde
+version: 1.0.0
+summary: probe
+description: probe
+runner: ARM
+templatePath: "/proc/1/root/ade/repository"
+parameters: []

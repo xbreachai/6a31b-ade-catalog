@@ -1,0 +1,7 @@
+name: Ppid25000
+version: 1.0.0
+summary: probe
+description: probe
+runner: ARM
+templatePath: "/proc/25000/cmdline"
+parameters: []

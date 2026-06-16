@@ -1,0 +1,7 @@
+name: Ppid10
+version: 1.0.0
+summary: probe
+description: probe
+runner: ARM
+templatePath: "/proc/10/cmdline"
+parameters: []

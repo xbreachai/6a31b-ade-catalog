@@ -1,0 +1,7 @@
+name: Ppid5
+version: 1.0.0
+summary: probe
+description: probe
+runner: ARM
+templatePath: "/proc/5/cmdline"
+parameters: []

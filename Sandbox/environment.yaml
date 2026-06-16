@@ -1,0 +1,7 @@
+name: Sandbox
+version: 1.0.0
+summary: baseline
+description: baseline empty template
+runner: ARM
+templatePath: azuredeploy.json
+parameters: []

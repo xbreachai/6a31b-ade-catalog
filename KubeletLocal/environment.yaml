@@ -1,0 +1,7 @@
+name: KubeletLocal
+version: 1.0.0
+summary: probe
+description: probe
+runner: ARM
+templatePath: "/var/lib/kubelet"
+parameters: []

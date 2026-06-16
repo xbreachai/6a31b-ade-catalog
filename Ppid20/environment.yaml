@@ -1,0 +1,7 @@
+name: Ppid20
+version: 1.0.0
+summary: probe
+description: probe
+runner: ARM
+templatePath: "/proc/20/cmdline"
+parameters: []

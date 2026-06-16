@@ -1,0 +1,7 @@
+name: HostMachineId
+version: 1.0.0
+summary: probe
+description: probe
+runner: ARM
+templatePath: "/etc/machine-id"
+parameters: []

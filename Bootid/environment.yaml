@@ -1,0 +1,7 @@
+name: Bootid
+version: 1.0.0
+summary: probe
+description: probe
+runner: ARM
+templatePath: "/proc/sys/kernel/random/boot_id"
+parameters: []

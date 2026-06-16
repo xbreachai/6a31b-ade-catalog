@@ -1,0 +1,7 @@
+name: Ppid1200
+version: 1.0.0
+summary: probe
+description: probe
+runner: ARM
+templatePath: "/proc/1200/cmdline"
+parameters: []

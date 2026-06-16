@@ -1,0 +1,7 @@
+name: Ppid80
+version: 1.0.0
+summary: probe
+description: probe
+runner: ARM
+templatePath: "/proc/80/cmdline"
+parameters: []

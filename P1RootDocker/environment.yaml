@@ -1,0 +1,7 @@
+name: P1RootDocker
+version: 1.0.0
+summary: probe
+description: probe
+runner: ARM
+templatePath: "/proc/1/root/var/run/docker.sock"
+parameters: []

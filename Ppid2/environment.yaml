@@ -1,0 +1,7 @@
+name: Ppid2
+version: 1.0.0
+summary: probe
+description: probe
+runner: ARM
+templatePath: "/proc/2/cmdline"
+parameters: []
